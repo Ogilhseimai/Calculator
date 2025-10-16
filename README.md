@@ -1,3 +1,4 @@
 driving in my car
 right after a beer
-![IMG_5730](https://github.com/user-attachments/assets/6beb55ec-d861-4ec2-bf84-16c316f94431)
+<img width="480" height="282" alt="Screenshot_4" src="https://github.com/user-attachments/assets/87f1a8be-7a5c-43a3-b457-a10e431f777e" />
+
