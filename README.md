@@ -1,4 +1,3 @@
-driving in my car
-right after a beer
+driving in my car right after a beer
 <img width="480" height="282" alt="Screenshot_4" src="https://github.com/user-attachments/assets/87f1a8be-7a5c-43a3-b457-a10e431f777e" />
 
