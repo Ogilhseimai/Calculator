@@ -17,57 +17,72 @@ int main() {
   switch (myNum) {
 
     case 1: {
+    int redo1;
+    do {
     printf ("Select two values to add \n");
     float value1;
     float value2;
     scanf("%f",&value1);
     scanf("%f",&value2);
     float summaryresult = value1 + value2;
-    printf("The result of this summary is %f", summaryresult);
-    Sleep(1000 * 10);
+    printf("The result of this summary is %f \n", summaryresult);
+    Sleep(1000);
+    printf("Would you like to add more values? (0/1) \n");
+    scanf("%d", &redo1);
+    }
+    while (redo1 == 1);
     break;
     }
 
     case 2: {
-    int redo;
+    int redo2;
     do {
     printf ("Select two values to subtract \n");
     float value1;
     float value2;
     scanf("%f",&value1);
     scanf("%f",&value2);
-    float summaryresult = value1 - value2;
+    float summaryresult = (value1) - (value2);
     printf("The result of this subtraction is %f \n", summaryresult);
     Sleep(1000);
     printf("Would you like to subtract more values? (0/1) \n");
-    scanf("%d", &redo);
-                }
-    while (redo == 1);
+    scanf("%d", &redo2);
+    }
+    while (redo2 == 1);
     break;
-
     }
     
      case 3: {
+    int redo3;
+    do {
     printf ("Select two values to multiply \n");
     float value1;
     float value2;
     scanf("%f",&value1);
     scanf("%f",&value2);
     float summaryresult = value1 * value2;
-    printf("The result of this multiplication is %f", summaryresult);
-    Sleep(1000 * 10);
+    printf("The result of this multiplication is %f \n", summaryresult);
+    Sleep(1000);
+    printf("Would you like to multiply more values? (0/1) \n");
+    scanf("%d", &redo3);
+    } while (redo3 == 1);
     break;
     }
 
     case 4: {
+    int redo4;
+    do {
     printf ("Select two values to divide \n");
     float value1;
     float value2;
     scanf("%f",&value1);
     scanf("%f",&value2);
     float summaryresult = value1 / value2;
-    printf("The result of this division is %f", summaryresult);
-    Sleep(1000 * 10);
+    printf("The result of this division is %f \n", summaryresult);
+    Sleep(1000);
+    printf("Would you like to divide more values? (0/1) \n");
+    scanf("%d", &redo4);
+    } while (redo4 == 1);
     break;
     }
     
