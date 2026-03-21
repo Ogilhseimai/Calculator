@@ -5,6 +5,7 @@
 
 
 int main() {
+  printf("(Warning. Numbers after the 7th digit will present inaccuracies)\n");
   printf("Select one of the options below:\n");
   printf("1) Summary\n");
   printf("2) Subtraction\n");
