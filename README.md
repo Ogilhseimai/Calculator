@@ -1,3 +1,5 @@
+Hey! This is my first published app, it's a calculator. Have fun mathing :P
+
 Driving in my car right after a beer
 
 
