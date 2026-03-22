@@ -5,6 +5,12 @@
 
 
 int main() {
+  
+  printf("Hello! Would you like to use the calculator? (Y/N)");
+  char choice;
+  scanf("%c", &choice);
+  do {
+ 
   printf("(Warning. Numbers after the 7th digit will present inaccuracies)\n");
   printf("Select one of the options below:\n");
   printf("1) Summary\n");
@@ -90,4 +96,9 @@ int main() {
   }
 
 return 0; 
+printf("Would you like to use the calculator again (Y/N)");
+scanf("%c", &choice);
+  } while (choice != 'N');
+
+
 }
