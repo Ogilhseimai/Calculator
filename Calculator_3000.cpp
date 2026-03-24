@@ -9,7 +9,6 @@ int main() {
   printf("Hello! Would you like to use the calculator? (0/1)\n");
   int choice;
   scanf("%d", &choice);
-  printf("mpompos");
   while (choice == 1) {
  
   printf("(Warning. Numbers after the 7th digit will present inaccuracies)\n");
